@@ -126,4 +126,4 @@ The exercise also highlighted the importance of secure application development, 
 
 ---
 
-*This walkthrough was completed for educational purposes within an authorized TryHackMe laboratory environment.*
+
